@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "source": "support", "text": "Login fails when using 2FA" },
+    { "source": "github", "text": "2FA login not working properly" },
+    { "source": "email", "text": "Pricing page is confusing" }
+  ]
+}
